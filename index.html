@@ -7,10 +7,13 @@
     <link rel="icon" href="logo.svg" />
     <link rel="stylesheet" href="style.css" />
     <script defer src="icons.js"></script>
-    <script defer src="motion.js"></script>
-    <script defer src="app.js"></script>
+    <script defer src="motion.js?v=4"></script>
+    <script defer src="app.js?v=4"></script>
     <link rel="stylesheet" href="atlantic.css" />
-    <script defer src="product.js"></script>
+    <link rel="stylesheet" href="collection.css?v=4" />
+    <script defer src="currents.js?v=4"></script>
+    <script defer src="collection.js?v=4"></script>
+    <script defer src="product.js?v=4"></script>
   </head>
   <body>
     <section id="hero">
@@ -24,6 +27,7 @@
         aria-hidden="true"
         src="waves.mp4"
       ></video>
+      <canvas id="currents" aria-hidden="true"></canvas>
       <header>
         <a class="brand" href="#hero"><img src="logo.svg" alt="" />Lantis</a>
         <nav id="nav"></nav>
@@ -36,7 +40,7 @@
         </div>
       </header>
       <main>
-        <div id="seal"><img src="logo.svg" alt="" /></div>
+        <button id="seal" data-act="state0"></button>
         <h1></h1>
         <p id="tag"></p>
         <div id="box">
@@ -54,14 +58,19 @@
         <div id="suggest"></div>
       </main>
       <div id="base">
-        <button id="sound"></button><button id="down"></button
-        ><button id="pause"></button>
+        <button id="sound"></button><button id="down"></button>
+        <div class="row" id="picker">
+          <div id="scenes"></div>
+          <div id="oceanList" hidden></div>
+          <button id="pause"></button>
+        </div>
       </div>
     </section>
     <section id="platform" class="page"></section>
     <section id="explore" class="page"></section>
     <section id="models" class="page"></section>
     <section id="developer" class="page"></section>
+    <section id="story" class="page"></section>
     <section id="faq" class="page"></section>
     <footer></footer>
     <dialog>
