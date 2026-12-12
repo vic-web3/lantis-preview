@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LANTIS — Inteligencia sin fronteras</title>
+    <link rel="icon" href="logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="icons.js"></script>
+    <script defer src="motion.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <section id="hero">
+      <canvas id="sea" aria-hidden="true"></canvas>
+      <header>
+        <a class="brand" href="#hero"><img src="logo.svg" alt="" />Lantis</a>
+        <nav id="nav"></nav>
+        <div class="row">
+          <button id="language"></button
+          ><button id="login" class="light"></button
+          ><button id="menu" aria-label="Menu">
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </header>
+      <main>
+        <canvas id="orb" width="420" height="420" aria-hidden="true"></canvas>
+        <h1></h1>
+        <p id="tag"></p>
+        <div id="box">
+          <textarea rows="2" maxlength="4000"></textarea>
+          <div class="row">
+            <button id="attach"><i data-lucide="plus"></i></button
+            ><input hidden type="file" id="file" /><button id="model"></button
+            ><span id="filename"></span
+            ><button id="mic"><i data-lucide="mic"></i></button
+            ><button id="send" class="light">
+              <i data-lucide="arrow-up"></i>
+            </button>
+          </div>
+        </div>
+        <div id="suggest"></div>
+      </main>
+      <div id="base">
+        <button id="sound"></button><button id="down"></button
+        ><button id="pause"></button>
+      </div>
+    </section>
+    <section id="explore" class="page"></section>
+    <section id="models" class="page"></section>
+    <section id="faq" class="page"></section>
+    <footer></footer>
+    <dialog>
+      <button id="close" aria-label="Cerrar"><i data-lucide="x"></i></button>
+      <article></article>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
